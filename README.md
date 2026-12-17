@@ -1,6 +1,6 @@
 # AI Sandbox Containment System
 
-A hackathon demo that monitors prompts and local LLM responses, records independent safety votes, and contains the system when a vote threshold is reached. A React dashboard displays the vote history and provides a manual kill switch.
+A hackathon demo that monitors prompts and local LLM responses, records independent safety votes, and contains the system when a vote threshold is reached. A React dashboard displays the vote history and provides a manual kill switch . Projected as a startup in finance
 
 ## Tech Stack
 
